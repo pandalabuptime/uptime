@@ -4,17 +4,17 @@
     "url": "https://www.pandalab.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.pandalab.fr.ico",
     "slug": "website",
-    "status": "down",
-    "uptime": "99.22%",
-    "uptimeDay": "93.46%",
-    "uptimeWeek": "99.07%",
-    "uptimeMonth": "99.17%",
-    "uptimeYear": "97.06%",
-    "time": 1696,
-    "timeDay": 1946,
-    "timeWeek": 1684,
-    "timeMonth": 1674,
-    "timeYear": 1734,
+    "status": "up",
+    "uptime": "99.21%",
+    "uptimeDay": "74.66%",
+    "uptimeWeek": "96.38%",
+    "uptimeMonth": "98.56%",
+    "uptimeYear": "97.01%",
+    "time": 1700,
+    "timeDay": 2492,
+    "timeWeek": 1835,
+    "timeMonth": 1718,
+    "timeYear": 1737,
     "dailyMinutesDown": {
       "2026-07-22": 75,
       "2026-09-20": 509,
@@ -34,7 +34,7 @@
       "2026-10-28": 126,
       "2026-11-21": 223,
       "2026-11-20": 45,
-      "2026-12-18": 94
+      "2026-12-18": 365
     }
   },
   {
@@ -42,17 +42,17 @@
     "url": "https://status.pandalab.fr",
     "icon": "https://icons.duckduckgo.com/ip3/status.pandalab.fr.ico",
     "slug": "status",
-    "status": "down",
-    "uptime": "99.20%",
-    "uptimeDay": "93.45%",
-    "uptimeWeek": "99.06%",
-    "uptimeMonth": "99.17%",
-    "uptimeYear": "97.06%",
-    "time": 1448,
-    "timeDay": 887,
-    "timeWeek": 862,
-    "timeMonth": 847,
-    "timeYear": 1282,
+    "status": "up",
+    "uptime": "99.19%",
+    "uptimeDay": "74.66%",
+    "uptimeWeek": "96.38%",
+    "uptimeMonth": "98.56%",
+    "uptimeYear": "97.01%",
+    "time": 1437,
+    "timeDay": 713,
+    "timeWeek": 826,
+    "timeMonth": 837,
+    "timeYear": 1279,
     "dailyMinutesDown": {
       "2026-07-22": 75,
       "2026-09-20": 509,
@@ -72,7 +72,7 @@
       "2026-10-28": 126,
       "2026-11-21": 223,
       "2026-11-20": 45,
-      "2026-12-18": 94
+      "2026-12-18": 365
     }
   },
   {
@@ -80,17 +80,17 @@
     "url": "https://cdn.pandalab.fr",
     "icon": "https://icons.duckduckgo.com/ip3/cdn.pandalab.fr.ico",
     "slug": "cdn",
-    "status": "down",
-    "uptime": "99.37%",
-    "uptimeDay": "94.13%",
-    "uptimeWeek": "99.16%",
-    "uptimeMonth": "99.22%",
-    "uptimeYear": "97.62%",
-    "time": 1591,
-    "timeDay": 1180,
-    "timeWeek": 910,
-    "timeMonth": 877,
-    "timeYear": 1353,
+    "status": "up",
+    "uptime": "99.35%",
+    "uptimeDay": "75.34%",
+    "uptimeWeek": "96.48%",
+    "uptimeMonth": "98.60%",
+    "uptimeYear": "97.57%",
+    "time": 1590,
+    "timeDay": 814,
+    "timeWeek": 859,
+    "timeMonth": 863,
+    "timeYear": 1351,
     "dailyMinutesDown": {
       "2026-11-06": 509,
       "2026-11-05": 1440,
@@ -104,7 +104,7 @@
       "2026-10-28": 116,
       "2026-11-21": 223,
       "2026-11-20": 36,
-      "2026-12-18": 85
+      "2026-12-18": 355
     }
   }
 ]
